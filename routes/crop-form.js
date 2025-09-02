@@ -3,7 +3,7 @@ const router = express.Router();
 const multer = require('multer');
 const path = require('path');
 const crypto = require('crypto');
-const Crop = require('../models/crop');
+const Crop = require('../models/Crop');
 
 // Set up multer storage for uploaded images
 const storage = multer.diskStorage({
